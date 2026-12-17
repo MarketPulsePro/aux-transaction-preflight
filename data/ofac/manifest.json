@@ -3,37 +3,37 @@
   "dataset": "US Treasury OFAC Sanctions List Service CSV mirror",
   "authority": "https://ofac.treasury.gov/sanctions-list-service",
   "mirror_operator": "AUX / PrdictionEdge",
-  "retrieved_at": "2026-12-17T12:55:28.260Z",
-  "valid_until": "2026-12-18T00:55:28.260Z",
+  "retrieved_at": "2026-12-17T21:59:37.940Z",
+  "valid_until": "2026-12-18T09:59:37.940Z",
   "refresh_interval_hours": 6,
   "files": [
     {
       "name": "SDN.CSV",
       "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
-      "bytes": 5868221,
-      "sha256": "0595ca7099c0ed40de4539bdec46e0f1aa4bb4f9f1a30b0caf5528b325a2bc23",
-      "source_last_modified": "Wed, 16 Dec 2026 14:06:14 GMT"
+      "bytes": 5868001,
+      "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
+      "source_last_modified": "Thu, 17 Dec 2026 19:33:15 GMT"
     },
     {
       "name": "CONS_PRIM.CSV",
       "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONS_PRIM.CSV",
       "bytes": 268568,
       "sha256": "4fe4f7faf8c5c329bb9f7cd5e145794aa267b21ec2ee5df82bacdd1d60a20545",
-      "source_last_modified": "Wed, 16 Dec 2026 14:06:14 GMT"
+      "source_last_modified": "Thu, 17 Dec 2026 19:33:15 GMT"
     },
     {
       "name": "ALT.CSV",
       "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ALT.CSV",
       "bytes": 1065674,
       "sha256": "d536b6710d1657ed2b3ce93c8fbb63a35ac2dd27efef1cc68a85d751801d2eaf",
-      "source_last_modified": "Wed, 16 Dec 2026 14:06:15 GMT"
+      "source_last_modified": "Thu, 17 Dec 2026 19:33:15 GMT"
     },
     {
       "name": "CONS_ALT.CSV",
       "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONS_ALT.CSV",
       "bytes": 69622,
       "sha256": "106ba0e33579c5d20693e414ad66a9145329f1db012a18c3bdc8f84491a32b81",
-      "source_last_modified": "Wed, 16 Dec 2026 14:06:15 GMT"
+      "source_last_modified": "Thu, 17 Dec 2026 19:33:16 GMT"
     }
   ],
   "integrity_policy": "AUX accepts a mirror file only while this manifest is fresh and its byte count and SHA-256 match."

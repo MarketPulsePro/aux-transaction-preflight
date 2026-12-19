@@ -3,8 +3,8 @@
   "dataset": "US Treasury OFAC Sanctions List Service CSV mirror",
   "authority": "https://ofac.treasury.gov/sanctions-list-service",
   "mirror_operator": "AUX / PrdictionEdge",
-  "retrieved_at": "2026-12-18T21:54:34.023Z",
-  "valid_until": "2026-12-19T09:54:34.023Z",
+  "retrieved_at": "2026-12-19T05:02:22.901Z",
+  "valid_until": "2026-12-19T17:02:22.901Z",
   "refresh_interval_hours": 6,
   "files": [
     {
